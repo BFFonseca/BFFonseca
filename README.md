@@ -1,7 +1,7 @@
 ## Hi there 👋
-I'm a curious and dynamic Firmware and Embedded Software engineer.
+I'm a (mostly) Firmware and Embedded Software engineer. Sometimes software or network dev/engineer as well, you know how it goes.
 
-Some of my projects include a Discord Bot [WIP], some 3D Prints and other Firmware code I'm working on.
+Some of my projects include a website (debugled.com), a Discord Bot [WIP], some 3D Prints and other Firmware code I'm working on.
 
 ### Professional work
   - 11/2023 - 07/2025 I worked on @BFFonsecaYnv

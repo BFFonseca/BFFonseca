@@ -1,13 +1,7 @@
 ## Hi there 👋
-I'm a (mostly) Firmware and Embedded Software engineer. Sometimes software or network dev/engineer as well, you know how it goes.
+I'm a (mostly) Firmware and Embedded Software engineer. Sometimes software or network dev/engineer as well, you know how it is.
 
-Some of my projects include a website (debugled.com), a Discord Bot [WIP], some 3D Prints and other Firmware code I'm working on.
-
-### Professional work
-  - 11/2023 - 07/2025 I worked on @BFFonsecaYnv
-
-    - I decided to centralize all my work in this account, instead of having a separate account for work. \
-     Most of the commits are private, but at least there's some activity.
+For more about me and my projects check out my website [DebugLED](https://debugled.com).
 <!--
 **BFFonseca/BFFonseca** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
